@@ -114,7 +114,7 @@ try:
 except:
     pass
 
-st.sidebar.markdown('<div class="sidebar-title">🚔 Crime AI</div>', unsafe_allow_html=True)
+st.sidebar.markdown('<div class="sidebar-title">🚔 CrimeVision </div>', unsafe_allow_html=True)
 
 # ---------------- THEME ----------------
 st.sidebar.markdown('<div class="sidebar-box">', unsafe_allow_html=True)

@@ -16,7 +16,7 @@ def show():
 
     # ---------------- SIDEBAR ----------------
     st.sidebar.markdown("### 📎 Project Info")
-    st.sidebar.info("Final Year ML Project\n\nCrime Prediction & Analysis System")
+    st.sidebar.info("Crime Prediction & Analysis System\n\nThis project combines data analytics, machine learning, and interactive visualization to provide insights into crime trends and support decision-making")
 
     st.sidebar.markdown("### 👨‍💻 Developer")
     st.sidebar.write("Sayandip Roy")
