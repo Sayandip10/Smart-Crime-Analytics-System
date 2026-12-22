@@ -188,7 +188,7 @@ def show():
 
     st.markdown("""
     <div class="card">
-        Final Year Computer Science Project <br><br>
+        SAYANDIP ROY <br><br>
         Focused on applying Machine Learning to real-world crime analytics.
     </div>
     """, unsafe_allow_html=True)
